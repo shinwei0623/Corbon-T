@@ -1,0 +1,9 @@
+{
+  "name": "樹木碳匯調查讚👍",
+  "description": "Mobile application for standardized forest carbon sink data collection based on Forestry Series No. 305.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
